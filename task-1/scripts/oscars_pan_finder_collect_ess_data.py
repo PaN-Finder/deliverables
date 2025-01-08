@@ -16,8 +16,9 @@
 #
 # 
 # Version: 3.0
-print("Retrieving ESS data for OSCARS PaN-Finder project - Task 1")
-print("----------------------------------------------------------")
+#
+#
+
 # import the necessary libraries
 import requests
 import json
@@ -25,6 +26,10 @@ import os
 import urllib.parse
 import datetime
 import random
+
+print("Retrieving ESS data for OSCARS PaN-Finder project - Task 1")
+print(datetime.datetime.now().isoformat())
+print("----------------------------------------------------------")
 
 
 # ESS PaNOSC API
@@ -43,7 +48,7 @@ batch_limit = 1000
 # fields that are not necessary and needs to be deleted from the entries saved in the output file
 fields_to_be_deleted_from_document = ["thumbnail","history"]
 
-# SciCat endpoints to retrieve published data and datasets
+# Endpoints to retrieve all the data
 panosc_documents_url = urllib.parse.urljoin(panosc_data_provider_url + "/", "documents")
 panosc_documents_count_url = urllib.parse.urljoin(panosc_documents_url + "/", "count")
 panosc_datasets_url = urllib.parse.urljoin(panosc_data_provider_url + "/", "datasets")
@@ -116,7 +121,7 @@ print("Number of public documents available in catalog : " + str(number_of_open_
 
 # Load all publicly available data  
 # (aka documents in PaNOSC terms, aka publishedData entities in SciCat terms),
-print("Starting panosc document collection...")
+print("Starting open document collection...")
 open_documents = []
 keep_going = True
 skip = initial_skip
@@ -189,6 +194,7 @@ with open(output_data_file,'w') as fh:
     json.dump(documents,fh)
 
 print("----------------------------------------------------------")
+print(datetime.datetime.now().isoformat())
 print("ESS data for OSCARS PaN-Finder project retrieved and saved")
 
 

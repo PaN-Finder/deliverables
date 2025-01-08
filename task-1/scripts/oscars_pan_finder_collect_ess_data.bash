@@ -6,7 +6,7 @@
 # Task 1 - Body of Knowledge
 #
 # Data collector for PaNOSC data provider:
-# - ESS (European Spallation Source)
+# - ESS (European Spallation Source, https://ess.eu)
 #
 # This script run the data collection script in the correct python environment.
 #
