@@ -97,12 +97,12 @@ New release of the PaNOSC Data Portal in the public code repository
 
 ### 6 Update strategy
 
-- __6.a__  ![Done](images/to_be_done.png)  
+- __6.a__  ![To be Done](images/to_be_done.png)  
 Production deployment of the update service on ESS infrastructure  
 
       Status: To be done
 
-- __6.b__  ![Done](images/to_be_done.png)  
+- __6.b__  ![To be Done](images/to_be_done.png)  
 Code repository containing the update service  
 
       Status: To be done
@@ -110,9 +110,9 @@ Code repository containing the update service
 ### 7 Community engagement
 
 - __7.a__  ![Done](images/to_be_done.png)  
-Project summary document  
+Project summary documents. See following __Final__ section.  
 
-      Status: To be done
+      Status: In Progress
 
 - __7.b__  ![Done](images/done.png)  
 Users Interviews  
@@ -127,6 +127,26 @@ _(Previously: One presentation or a poster)_
 Please see the [README](https://github.com/PaN-Finder/deliverables/blob/main/task-7/README_task_7.md) file for task 7 for the complete list.
 
       Status: Done
+
+### Final: End of the project deliverables
+
+- __f.a__ ![To be Done](images/to_be_done.png)
+A final public summary of the project in PDF format (maximum 2,000 characters, including spaces);
+
+- __f.b__ ![To be Done](images/to_be_done.png)
+A scientific journal-style article summarising the main project results and the methodology used;
+
+- __f.c__ ![Done](images/done.png)
+A poster presenting your project;  
+[OSCARS-PaN-Finder-final-poster.png](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-poster.png)
+[OSCARS-PaN-Finder-final-poster.pdf](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-poster.pdf)
+
+- __f.d__ ![To be Done](images/to_be_done.png)
+A 1-minute video to accompany the poster, presenting it;
+
+- __f.e__ ![To be Done](images/to_be_done.png)
+A Self-Assessment submitted via the webform.
+
 
 ## Funding
 
