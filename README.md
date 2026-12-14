@@ -146,8 +146,11 @@ A poster presenting your project;
 
       Status: Done
 
-- __f.d__ ![To be Done](images/to_be_done.png)
+- __f.d__ ![Done](images/done.png)
 A 1-minute video to accompany the poster, presenting it;
+[OSCARS-PaN-Finder-final-video.mp4](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-video.mp4)
+
+      Status: Done
 
 - __f.e__ ![To be Done](images/to_be_done.png)
 A Self-Assessment submitted via the webform.
