@@ -134,7 +134,7 @@ Please see the [README](https://github.com/PaN-Finder/deliverables/blob/main/tas
 A final public summary of the project in PDF format (maximum 2,000 characters, including spaces);
 [OSCARS-PaN-Finder-final-public-summary.pdf](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-public-summary.pdf)
 
-      Staus: Done
+      Status: Done
 
 - __f.b__ ![To be Done](images/to_be_done.png)
 A scientific journal-style article summarising the main project results and the methodology used;
@@ -144,7 +144,7 @@ A poster presenting your project;
 [OSCARS-PaN-Finder-final-poster.png](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-poster.png)
 [OSCARS-PaN-Finder-final-poster.pdf](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-poster.pdf)
 
-      Staus: Done
+      Status: Done
 
 - __f.d__ ![To be Done](images/to_be_done.png)
 A 1-minute video to accompany the poster, presenting it;
