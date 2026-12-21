@@ -136,8 +136,9 @@ A final public summary of the project in PDF format (maximum 2,000 characters, i
 
       Status: Done
 
-- __f.b__ ![To be Done](images/to_be_done.png)
+- __f.b__ ![Done](images/done.png)
 A scientific journal-style article summarising the main project results and the methodology used;
+[OSCARS-PaN-Finder-final-article.pdf](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-article.pdf)
 
 - __f.c__ ![Done](images/done.png)
 A poster presenting your project;  
