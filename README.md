@@ -97,12 +97,12 @@ New release of the PaNOSC Data Portal in the public code repository
 
 ### 6 Update strategy
 
-- __6.a__  ![To be Done](images/to_be_done.png)  
+- __6.a__  ![In progress](images/in_progress.png)  
 Production deployment of the update service on ESS infrastructure  
 
       Status: To be done
 
-- __6.b__  ![To be Done](images/to_be_done.png)  
+- __6.b__  ![In progress](images/in_progress.png)  
 Code repository containing the update service  
 
       Status: To be done
@@ -131,30 +131,30 @@ Please see the [README](https://github.com/PaN-Finder/deliverables/blob/main/tas
 ### Final: End of the project deliverables
 
 - __f.a__ ![Done](images/done.png)
-A final public summary of the project in PDF format (maximum 2,000 characters, including spaces);
+A final public summary of the project in PDF format (maximum 2,000 characters, including spaces);  
 [OSCARS-PaN-Finder-final-public-summary.pdf](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-public-summary.pdf)
 
       Status: Done
 
 - __f.b__ ![Done](images/done.png)
-A scientific journal-style article summarising the main project results and the methodology used;
+A scientific journal-style article summarising the main project results and the methodology used;  
 [OSCARS-PaN-Finder-final-article.pdf](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-article.pdf)
 
 - __f.c__ ![Done](images/done.png)
 A poster presenting your project;  
-[OSCARS-PaN-Finder-final-poster.png](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-poster.png)
-[OSCARS-PaN-Finder-final-poster.pdf](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-poster.pdf)
+[OSCARS-PaN-Finder-final-poster.png](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-poster.png)  
+[OSCARS-PaN-Finder-final-poster.pdf](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-poster.pdf)  
 
       Status: Done
 
 - __f.d__ ![Done](images/done.png)
-A 1-minute video to accompany the poster, presenting it;
-[OSCARS-PaN-Finder-final-video.mp4](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-video.mp4)
+A 1-minute video to accompany the poster, presenting it;  
+[OSCARS-PaN-Finder-final-video.mp4](https://github.com/PaN-Finder/deliverables/blob/main/final/OSCARS-PaN-Finder-final-video.mp4)  
 
       Status: Done
 
 - __f.e__ ![To be Done](images/to_be_done.png)
-A Self-Assessment submitted via the webform.
+A Self-Assessment submitted via the webform.  
 
 
 ## Funding
